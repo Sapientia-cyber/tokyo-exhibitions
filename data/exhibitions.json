@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02",
+  "generatedAt": "2026-12-03",
   "region": "東京",
   "venues": [
     {
@@ -461,14 +461,6 @@
       "url": "https://www.tobikan.jp/exhibition/2026_waysofreading.html"
     },
     {
-      "venue": "geidai",
-      "title": "芸術未来研究場展2026 日程",
-      "start": "2026-11-20",
-      "end": "2026-12-02",
-      "category": "企画展",
-      "url": "https://museum.geidai.ac.jp/exhibit/2026/11/gmk2026.html"
-    },
-    {
       "venue": "tsg",
       "title": "ニコライ・アストルップ",
       "start": "2026-11-21",
@@ -491,6 +483,14 @@
       "end": "2027-03-07",
       "category": "企画展",
       "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/"
+    },
+    {
+      "venue": "icc",
+      "title": "展示 リサーチ・コンプレックス NTT R＆D @ICC 「身体性BEYOND」",
+      "start": "2026-12-05",
+      "end": "2027-03-07",
+      "category": "企画展",
+      "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/"
     },
     {
       "venue": "icc",
