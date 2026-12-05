@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-05",
   "region": "東京",
   "venues": [
     {
@@ -507,6 +507,14 @@
       "end": "2026-12-22",
       "category": "企画展",
       "url": "https://museum.geidai.ac.jp/exhibit/2026/12/hakase2026.html"
+    },
+    {
+      "venue": "geidai",
+      "title": "予告 第11回東京都特別支援学校アートプロジェクト展 日程",
+      "start": "2027-01-06",
+      "end": "2027-01-15",
+      "category": "企画展",
+      "url": "https://museum.geidai.ac.jp/exhibit/2027/01/artproject-tokyo26.html"
     },
     {
       "venue": "sompo",
