@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "region": "東京",
   "venues": [
     {
@@ -246,14 +246,6 @@
     },
     {
       "venue": "tobikan",
-      "title": "開館100周年記念 この場所の風景―上野・大牟田・ブエノスアイレス",
-      "start": "2026-07-23",
-      "end": "2026-10-07",
-      "category": "企画展",
-      "url": "https://www.tobikan.jp/exhibition/2026_viewsofthisplace.html"
-    },
-    {
-      "venue": "tobikan",
       "title": "開館100周年記念 大英博物館日本美術コレクション 百花繚乱～海を越えた江戸絵画",
       "start": "2026-07-25",
       "end": "2026-10-18",
@@ -267,22 +259,6 @@
       "end": "2026-10-12",
       "category": "企画展",
       "url": "https://www.nezu-muse.or.jp/"
-    },
-    {
-      "venue": "mot",
-      "title": "多田美波―光、凛と ゆれる",
-      "start": "2026-08-29",
-      "end": "2026-12-06",
-      "category": "企画展",
-      "url": "https://www.mot-art-museum.jp/exhibitions/"
-    },
-    {
-      "venue": "mot",
-      "title": "共時的星叢 ―時を共にした星たち 越境する芸術のまなざし",
-      "start": "2026-09-05",
-      "end": "2026-12-13",
-      "category": "企画展",
-      "url": "https://www.mot-art-museum.jp/exhibitions/"
     },
     {
       "venue": "nact",
@@ -515,6 +491,38 @@
       "end": "2027-01-15",
       "category": "企画展",
       "url": "https://museum.geidai.ac.jp/exhibit/2027/01/artproject-tokyo26.html"
+    },
+    {
+      "venue": "mot",
+      "title": "2026年度 展覧会ラインアップ[",
+      "start": "2027-01-06",
+      "end": "2027-01-21",
+      "category": "コレクション展",
+      "url": "https://www.mot-art-museum.jp/exhibitions/motlineup_2026.pdf"
+    },
+    {
+      "venue": "mot",
+      "title": "これからの展覧会 開催中の展覧会 これからの展覧会 年間展覧会ラインナップ 開催中の展覧会 開催中 共時的星叢──時を共にした星たち 越境する芸術のまなざし",
+      "start": "2027-01-06",
+      "end": "2027-01-21",
+      "category": "コレクション展",
+      "url": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026/"
+    },
+    {
+      "venue": "mot",
+      "title": "コレクション展示 開催中 MOTコレクション いつかの光を今みている",
+      "start": "2027-01-06",
+      "end": "2027-01-21",
+      "category": "コレクション展",
+      "url": "https://www.mot-art-museum.jp/exhibitions/mot-collection-260919/"
+    },
+    {
+      "venue": "mot",
+      "title": "共時的星叢──時を共にした星たち 越境する芸術のまなざし",
+      "start": "2027-01-06",
+      "end": "2027-01-21",
+      "category": "コレクション展",
+      "url": "https://www.mot-art-museum.jp/exhibitions/Constellation/"
     },
     {
       "venue": "sompo",
