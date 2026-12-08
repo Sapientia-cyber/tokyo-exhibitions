@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07",
+  "generatedAt": "2026-12-08",
   "region": "東京",
   "venues": [
     {
@@ -637,6 +637,14 @@
       "url": "https://www.artizon.museum/exhibition/detail/616"
     },
     {
+      "venue": "teien",
+      "title": "ルネ・ラリック展 開催予定",
+      "start": "2027-07-03",
+      "end": "2027-09-12",
+      "category": "企画展",
+      "url": "https://www.teien-art-museum.ne.jp/exhibition/20270703-0912_rl/"
+    },
+    {
       "venue": "tobikan",
       "title": "レンブラントからモネ、ゴッホ ハマー美術館展",
       "start": "2027-09-11",
@@ -645,12 +653,28 @@
       "url": "https://www.tobikan.jp/exhibition/2027_hammer.html"
     },
     {
+      "venue": "teien",
+      "title": "生誕130年 山名文夫 つかまえてはなさないデザイン 開催予定",
+      "start": "2027-10-09",
+      "end": "2027-12-19",
+      "category": "企画展",
+      "url": "https://www.teien-art-museum.ne.jp/exhibition/20271009-1219_yamanaayao/"
+    },
+    {
       "venue": "artizon",
       "title": "石橋財団コレクション選 特集コーナー展示 ロダンに捧ぐ",
       "start": "2027-10-16",
       "end": "2028-01-30",
       "category": "コレクション展",
       "url": "https://www.artizon.museum/exhibition/detail/619"
+    },
+    {
+      "venue": "teien",
+      "title": "田中千代展 開催予定",
+      "start": "2028-01-22",
+      "end": "2028-04-09",
+      "category": "企画展",
+      "url": "https://www.teien-art-museum.ne.jp/exhibition/20280122-0409_tanakachiyo/"
     }
   ]
 }
