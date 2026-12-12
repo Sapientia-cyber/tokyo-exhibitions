@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-12",
   "region": "東京",
   "venues": [
     {
@@ -251,14 +251,6 @@
       "end": "2026-10-18",
       "category": "特別展",
       "url": "https://www.tobikan.jp/exhibition/2026_britishmuseum.html"
-    },
-    {
-      "venue": "nezu",
-      "title": "やきもの名品紀行 ―中国・日本・朝鮮半島―",
-      "start": "2026-08-15",
-      "end": "2026-10-12",
-      "category": "企画展",
-      "url": "https://www.nezu-muse.or.jp/"
     },
     {
       "venue": "nact",
