@@ -278,7 +278,7 @@
     },
     {
       "venue": "momat",
-      "title": "所蔵作品展 MOMATコレクション（9/29–1/11）",
+      "title": "所蔵作品展 MOMATコレクション",
       "start": "2026-09-29",
       "end": "2027-01-11",
       "category": "コレクション展",
@@ -493,22 +493,6 @@
       "url": "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/"
     },
     {
-      "venue": "operacity",
-      "title": "これからの展覧会",
-      "start": "2027-01-16",
-      "end": "2027-03-22",
-      "category": "コレクション展",
-      "url": "https://www.operacity.jp/ag/exh/upcoming_exhibitions/"
-    },
-    {
-      "venue": "2121",
-      "title": "[これからのプログラム] 時間展",
-      "start": "2027-02-05",
-      "end": "2027-05-23",
-      "category": "企画展",
-      "url": "https://www.2121designsight.jp/program/time/"
-    },
-    {
       "venue": "top",
       "title": "恵比寿映像祭2027 あそびのルール｜Rules of Play",
       "start": "2027-02-05",
@@ -550,7 +534,7 @@
     },
     {
       "venue": "momat",
-      "title": "速水御舟展（仮称）",
+      "title": "速水御舟展",
       "start": "2027-03-19",
       "end": "2027-05-09",
       "category": "企画展",
