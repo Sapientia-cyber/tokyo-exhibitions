@@ -144,6 +144,7 @@ def get_js(url: str) -> str:
 
 NOISE = re.compile(
     r"^(過去の|これまでの|次回|今後|一覧|もっと|詳細|チケット|アクセス|ホーム|"
+    r"詳しく|[BＢ]?\d+Fロビー|公式|年間|これから|ラインアップ|ラインナップ|\d{4}年度|開催中の展覧会|"
     r"English|BACK|MORE|READ|VIEW|PAST|CURRENT|UPCOMING)", re.I)
 STRIP_LABEL = re.compile(r"^(特別展|企画展|展覧会|開催中|会期中|NEW|New)\s*[:：]?\s*")
 
@@ -155,7 +156,17 @@ def clean_title(text: str) -> str:
     t = re.split(r"\d{4}[./]\d{1,2}[./]\d{1,2}", t)[0]
     t = STRIP_LABEL.sub("", t)
     t = re.sub(r"\s+", " ", t).strip(" 　|｜/・-—–")
-    return t
+    # 「開催中の展覧会 〇〇展」の「開催中」だけ消えて「の展覧会」が残るのを除く
+    t = re.sub(r"^(開催中|開催予定|現在開催中)?の?展覧会\s+", "", t)
+    # 先頭の分類ラベル・[見出し]、末尾の状態・場所の語を除く
+    t = re.sub(r"^\[[^\]]*\]\s*", "", t)
+    for _ in range(3):
+        t = re.sub(r"^(予告|展示|企画展|開催中|開催予定|開催終了)[,、]?\s+", "", t)
+        t = re.sub(r"\s+(日程|開催中|開催予定|開催終了)$", "", t)
+        t = re.sub(r"(\s+(全展示室|展示室|[BＢ]?\d+F(\s*(展示室|ホール|ロビー))?))+$", "", t)
+    t = re.sub(r"\s+(開催中|開催予定)\s+", " ", t)
+    t = t.rstrip("[［( （")
+    return t.strip(" 　|｜/・-—–")
 
 
 def categorize(cfg: dict, href: str, text: str) -> str:
@@ -199,8 +210,11 @@ def harvest(html: str, cfg: dict, debug: bool = False) -> list[dict]:
                 print(f"    skip(title): {title!r} <- {anchor_text[:40]!r}")
             continue
 
-        key = (title, str(rng[0]))
+        key = (urljoin(base, href), str(rng[0]), str(rng[1]))
         if key in found:
+            # 同じ展覧会への別リンク（画像・「詳しくはこちら」等）。長いほうの題名を採用
+            if len(title) > len(found[key]["title"]):
+                found[key]["title"] = title
             continue
         found[key] = dict(
             title=title,
