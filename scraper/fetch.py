@@ -295,7 +295,15 @@ def main() -> int:
             failed.append(vid)
             print(f"  ✗ {cfg['name']}: {type(e).__name__}: {e}", file=sys.stderr)
 
-    kept = [e for e in old if e.get("venue") not in fetched]
+    kept = []
+    for e in old:
+        if e.get("venue") in fetched:
+            continue
+        # 取得できなかった館の前回データにも、題名の掃除を当てる
+        t = clean_title(e["title"])
+        if len(t) < 4 or NOISE.match(t):
+            continue
+        kept.append(dict(e, title=t))
     merged = kept + [dict(venue=vid, **r) for vid, rows in fetched.items() for r in rows]
 
     cutoff = dt.date.today() - dt.timedelta(days=args.keep_days)
