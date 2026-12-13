@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12",
+  "generatedAt": "2026-12-13",
   "region": "東京",
   "venues": [
     {
@@ -448,7 +448,7 @@
       "venue": "icc",
       "title": "展示 5Fロビー 無料展示エリア",
       "start": "2026-12-05",
-      "end": "2027-03-07",
+      "end": "2027-03-28",
       "category": "企画展",
       "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/"
     },
@@ -456,7 +456,7 @@
       "venue": "icc",
       "title": "展示 リサーチ・コンプレックス NTT R＆D @ICC 「身体性BEYOND」",
       "start": "2026-12-05",
-      "end": "2027-03-07",
+      "end": "2027-03-28",
       "category": "企画展",
       "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/"
     },
