@@ -238,7 +238,7 @@
     },
     {
       "venue": "geidai",
-      "title": "「魅せる収蔵庫」＋バックヤードツアー【事前予約制】 日程",
+      "title": "「魅せる収蔵庫」＋バックヤードツアー【事前予約制】",
       "start": "2026-04-21",
       "end": "2027-03-30",
       "category": "企画展",
@@ -262,15 +262,7 @@
     },
     {
       "venue": "sompo",
-      "title": "の展覧会 開館50周年記念 アルベール・マルケ展",
-      "start": "2026-09-22",
-      "end": "2026-12-13",
-      "category": "企画展",
-      "url": "https://www.sompo-museum.org/exhibitions/2025/albertmarquet/"
-    },
-    {
-      "venue": "sompo",
-      "title": "詳しくはこちら",
+      "title": "開館50周年記念 アルベール・マルケ展",
       "start": "2026-09-22",
       "end": "2026-12-13",
       "category": "企画展",
@@ -302,7 +294,7 @@
     },
     {
       "venue": "top",
-      "title": "ふたたびくみたてる 日本の新進作家 vol. 23 3F 展示室",
+      "title": "ふたたびくみたてる 日本の新進作家 vol. 23",
       "start": "2026-09-30",
       "end": "2027-01-17",
       "category": "企画展",
@@ -310,7 +302,7 @@
     },
     {
       "venue": "top",
-      "title": "デュエット――アジアン・コンテンポラリー 2F 展示室",
+      "title": "デュエット――アジアン・コンテンポラリー",
       "start": "2026-09-30",
       "end": "2027-01-17",
       "category": "企画展",
@@ -318,7 +310,7 @@
     },
     {
       "venue": "top",
-      "title": "岡田 敦｜幻の馬 Yururi Island 1950-2026 B1F 展示室",
+      "title": "岡田 敦｜幻の馬 Yururi Island 1950-2026",
       "start": "2026-09-30",
       "end": "2027-01-17",
       "category": "企画展",
@@ -326,7 +318,7 @@
     },
     {
       "venue": "teien",
-      "title": "マリメッコ展 模様のちから 開催中",
+      "title": "マリメッコ展 模様のちから",
       "start": "2026-10-03",
       "end": "2026-12-20",
       "category": "企画展",
@@ -334,7 +326,7 @@
     },
     {
       "venue": "teien",
-      "title": "愛を紡ぎ、祈りを刻む―リトアニアの手仕事― 開催予定",
+      "title": "愛を紡ぎ、祈りを刻む―リトアニアの手仕事―",
       "start": "2026-10-03",
       "end": "2026-12-20",
       "category": "企画展",
@@ -446,31 +438,23 @@
     },
     {
       "venue": "icc",
-      "title": "展示 5Fロビー 無料展示エリア",
-      "start": "2026-12-05",
-      "end": "2027-03-28",
-      "category": "企画展",
-      "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/5th-floor-lobby-from-dec-05-2026/"
-    },
-    {
-      "venue": "icc",
-      "title": "展示 リサーチ・コンプレックス NTT R＆D @ICC 「身体性BEYOND」",
-      "start": "2026-12-05",
-      "end": "2027-03-28",
-      "category": "企画展",
-      "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/"
-    },
-    {
-      "venue": "icc",
-      "title": "展示, 企画展 わたしの身体はだれのもの？",
+      "title": "わたしの身体はだれのもの？",
       "start": "2026-12-05",
       "end": "2027-03-07",
       "category": "企画展",
       "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/"
     },
     {
+      "venue": "icc",
+      "title": "リサーチ・コンプレックス NTT R＆D @ICC 「身体性BEYOND」",
+      "start": "2026-12-05",
+      "end": "2027-03-28",
+      "category": "企画展",
+      "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/beyond-embodiment-from-dec-05-2026/"
+    },
+    {
       "venue": "geidai",
-      "title": "予告 東京藝術大学大学院美術研究科 博士審査展2026 日程",
+      "title": "東京藝術大学大学院美術研究科 博士審査展2026",
       "start": "2026-12-14",
       "end": "2026-12-22",
       "category": "企画展",
@@ -478,7 +462,7 @@
     },
     {
       "venue": "geidai",
-      "title": "予告 第11回東京都特別支援学校アートプロジェクト展 日程",
+      "title": "第11回東京都特別支援学校アートプロジェクト展",
       "start": "2027-01-06",
       "end": "2027-01-15",
       "category": "企画展",
@@ -486,23 +470,7 @@
     },
     {
       "venue": "mot",
-      "title": "2026年度 展覧会ラインアップ[",
-      "start": "2027-01-06",
-      "end": "2027-01-21",
-      "category": "コレクション展",
-      "url": "https://www.mot-art-museum.jp/exhibitions/motlineup_2026.pdf"
-    },
-    {
-      "venue": "mot",
-      "title": "これからの展覧会 開催中の展覧会 これからの展覧会 年間展覧会ラインナップ 開催中の展覧会 開催中 共時的星叢──時を共にした星たち 越境する芸術のまなざし",
-      "start": "2027-01-06",
-      "end": "2027-01-21",
-      "category": "コレクション展",
-      "url": "https://www.mot-art-museum.jp/exhibitions/tokyo-art-book-fair-2026/"
-    },
-    {
-      "venue": "mot",
-      "title": "コレクション展示 開催中 MOTコレクション いつかの光を今みている",
+      "title": "コレクション展示 MOTコレクション いつかの光を今みている",
       "start": "2027-01-06",
       "end": "2027-01-21",
       "category": "コレクション展",
@@ -515,14 +483,6 @@
       "end": "2027-01-21",
       "category": "コレクション展",
       "url": "https://www.mot-art-museum.jp/exhibitions/Constellation/"
-    },
-    {
-      "venue": "sompo",
-      "title": "生誕130年 東郷青児展",
-      "start": "2027-01-09",
-      "end": "2027-02-21",
-      "category": "企画展",
-      "url": "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/"
     },
     {
       "venue": "sompo",
@@ -550,7 +510,7 @@
     },
     {
       "venue": "top",
-      "title": "恵比寿映像祭2027 あそびのルール｜Rules of Play 全展示室 展示室 1Fホール",
+      "title": "恵比寿映像祭2027 あそびのルール｜Rules of Play",
       "start": "2027-02-05",
       "end": "2027-02-21",
       "category": "企画展",
@@ -574,14 +534,6 @@
     },
     {
       "venue": "artizon",
-      "title": "年間スケジュール",
-      "start": "2027-02-23",
-      "end": "2027-05-30",
-      "category": "コレクション展",
-      "url": "https://www.artizon.museum/exhibition/schedule"
-    },
-    {
-      "venue": "artizon",
       "title": "藤島武二 —創造の軌跡",
       "start": "2027-02-23",
       "end": "2027-05-30",
@@ -590,7 +542,7 @@
     },
     {
       "venue": "geidai",
-      "title": "予告 藝大取手コレクション展2027 もっと！取手の藝大美術館 Geidai TORIDE Collection 2027 Welcome, Again! 日程",
+      "title": "藝大取手コレクション展2027 もっと！取手の藝大美術館 Geidai TORIDE Collection 2027 Welcome, Again!",
       "start": "2027-03-06",
       "end": "2027-03-22",
       "category": "企画展",
@@ -606,7 +558,7 @@
     },
     {
       "venue": "geidai",
-      "title": "予告 出光美術館開館60周年記念 藝大でみる珠玉の出光コレクション 日程",
+      "title": "出光美術館開館60周年記念 藝大でみる珠玉の出光コレクション",
       "start": "2027-03-27",
       "end": "2027-05-23",
       "category": "企画展",
@@ -630,7 +582,7 @@
     },
     {
       "venue": "teien",
-      "title": "ルネ・ラリック展 開催予定",
+      "title": "ルネ・ラリック展",
       "start": "2027-07-03",
       "end": "2027-09-12",
       "category": "企画展",
@@ -646,7 +598,7 @@
     },
     {
       "venue": "teien",
-      "title": "生誕130年 山名文夫 つかまえてはなさないデザイン 開催予定",
+      "title": "生誕130年 山名文夫 つかまえてはなさないデザイン",
       "start": "2027-10-09",
       "end": "2027-12-19",
       "category": "企画展",
@@ -662,7 +614,7 @@
     },
     {
       "venue": "teien",
-      "title": "田中千代展 開催予定",
+      "title": "田中千代展",
       "start": "2028-01-22",
       "end": "2028-04-09",
       "category": "企画展",
