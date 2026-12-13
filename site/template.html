@@ -444,7 +444,7 @@ function renderGantt(items){
   for(const [vname,list] of venues){
     list.sort((a,b)=>a.start-b.start || a.title.localeCompare(b.title,"ja"));
     const v = DATA.venues.find(x=>x.name===vname)||{};
-    const lanes = packLanes(list);
+    const lanes = packLanes(list,from,to,px,laneW);
     html += `<div class="vgroup">
       <div class="vname" style="width:${VCOL}px"><b>${esc(vname)}</b><span>${esc(v.area||"")}・${esc(v.station||"")}</span></div>
       <div class="lanes" style="width:${laneW}px">
@@ -456,17 +456,25 @@ function renderGantt(items){
   html += `</div>`;
   grid.innerHTML=html;
 }
-function packLanes(list){
+function packLanes(list,from,to,px,laneW){
+  // 短いバーは題名を横に出すので、その文字の幅も「使っている場所」として数える
   const lanes=[];
   for(const i of list){
+    const x = Math.max(0, px(i.start));
+    const x2 = Math.min(laneW, px(new Date(+i.end+MS)));
+    const w = Math.max(14, x2-x);
+    let l = x, r = x+w;
+    if(w < 78){
+      const lw = Math.min(300, i.title.length*12+16);
+      if(laneW-(x+w)-8 > 90) r = x+w+6+lw; else l = x-6-lw;
+    }
     let placed=false;
     for(const lane of lanes){
-      const last=lane[lane.length-1];
-      if(i.start - last.end > 3*MS){ lane.push(i); placed=true; break; }
+      if(lane.every(o => r+6 <= o.l || l-6 >= o.r)){ lane.push({i,l,r}); placed=true; break; }
     }
-    if(!placed) lanes.push([i]);
+    if(!placed) lanes.push([{i,l,r}]);
   }
-  return lanes;
+  return lanes.map(lane=>lane.map(o=>o.i));
 }
 function barHtml(i,from,to,px,laneW){
   const clipL = i.start<from, clipR = i.end>=to;
