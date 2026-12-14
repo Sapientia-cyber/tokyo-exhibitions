@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13",
+  "generatedAt": "2026-12-14",
   "region": "東京",
   "venues": [
     {
@@ -261,14 +261,6 @@
       "url": "https://www.nact.jp/exhibition_special/2026/louvre2026/"
     },
     {
-      "venue": "sompo",
-      "title": "開館50周年記念 アルベール・マルケ展",
-      "start": "2026-09-22",
-      "end": "2026-12-13",
-      "category": "企画展",
-      "url": "https://www.sompo-museum.org/exhibitions/2025/albertmarquet/"
-    },
-    {
       "venue": "momat",
       "title": "あみ・ど・ぱり 巴里の日本人芸術家たち",
       "start": "2026-09-29",
@@ -491,6 +483,14 @@
       "end": "2027-02-21",
       "category": "企画展",
       "url": "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/"
+    },
+    {
+      "venue": "geidai",
+      "title": "Avec Le Balcon 2026 試演会",
+      "start": "2027-01-10",
+      "end": "2027-01-10",
+      "category": "企画展",
+      "url": "https://museum.geidai.ac.jp/exhibit/2027/01/avec-le-balcon-2026.html"
     },
     {
       "venue": "top",
