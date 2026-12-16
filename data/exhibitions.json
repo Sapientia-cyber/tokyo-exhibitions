@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-16",
   "region": "東京",
   "venues": [
     {
@@ -491,6 +491,14 @@
       "end": "2027-01-10",
       "category": "企画展",
       "url": "https://museum.geidai.ac.jp/exhibit/2027/01/avec-le-balcon-2026.html"
+    },
+    {
+      "venue": "2121",
+      "title": "Absent yet Present",
+      "start": "2027-01-16",
+      "end": "2027-02-14",
+      "category": "小企画",
+      "url": "https://www.2121designsight.jp/gallery3/absent_yet_present/"
     },
     {
       "venue": "top",
