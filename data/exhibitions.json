@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-18",
   "region": "東京",
   "venues": [
     {
@@ -243,14 +243,6 @@
       "end": "2027-03-30",
       "category": "企画展",
       "url": "https://museum.geidai.ac.jp/exhibit/2025/04/Toride-Annex-Storage.html"
-    },
-    {
-      "venue": "tobikan",
-      "title": "開館100周年記念 大英博物館日本美術コレクション 百花繚乱～海を越えた江戸絵画",
-      "start": "2026-07-25",
-      "end": "2026-10-18",
-      "category": "特別展",
-      "url": "https://www.tobikan.jp/exhibition/2026_britishmuseum.html"
     },
     {
       "venue": "nact",
