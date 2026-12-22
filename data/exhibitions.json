@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20",
+  "generatedAt": "2026-12-22",
   "region": "東京",
   "venues": [
     {
@@ -475,6 +475,14 @@
       "end": "2027-02-14",
       "category": "小企画",
       "url": "https://www.2121designsight.jp/gallery3/absent_yet_present/"
+    },
+    {
+      "venue": "geidai",
+      "title": "第7５回 東京藝術大学 卒業・修了作品展",
+      "start": "2027-01-28",
+      "end": "2027-02-02",
+      "category": "企画展",
+      "url": "https://museum.geidai.ac.jp/exhibit/2027/01/sotsuten26.html"
     },
     {
       "venue": "top",
