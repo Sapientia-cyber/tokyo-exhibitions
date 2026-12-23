@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2026-12-23",
   "region": "東京",
   "venues": [
     {
@@ -422,14 +422,6 @@
     },
     {
       "venue": "geidai",
-      "title": "東京藝術大学大学院美術研究科 博士審査展2026",
-      "start": "2026-12-14",
-      "end": "2026-12-22",
-      "category": "企画展",
-      "url": "https://museum.geidai.ac.jp/exhibit/2026/12/hakase2026.html"
-    },
-    {
-      "venue": "geidai",
       "title": "第11回東京都特別支援学校アートプロジェクト展",
       "start": "2027-01-06",
       "end": "2027-01-15",
@@ -462,7 +454,7 @@
     },
     {
       "venue": "geidai",
-      "title": "Avec Le Balcon 2026 試演会",
+      "title": "Avec Le Balcon 2026 試演会 ゆらぐ、ゆがむ、ゆらめく《月に憑かれたピエロ》",
       "start": "2027-01-10",
       "end": "2027-01-10",
       "category": "企画展",
@@ -478,7 +470,7 @@
     },
     {
       "venue": "geidai",
-      "title": "第7５回 東京藝術大学 卒業・修了作品展",
+      "title": "第75回 東京藝術大学 卒業・修了作品展",
       "start": "2027-01-28",
       "end": "2027-02-02",
       "category": "企画展",
